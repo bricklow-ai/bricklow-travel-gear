@@ -1,0 +1,24 @@
+---
+title: Honest travel gear guides for UK travellers
+description: Plain-English travel gear guides for UK travellers. Bags that fit budget airline rules, plug adapters, power banks you can fly with and packing cubes.
+---
+<section class="hero">
+  <h1>Travel gear, explained without the hype.</h1>
+  <p>Plain-English buying guides for people flying from the UK. We check the airline rules first, then tell you what actually matters, what to avoid, and which options are worth a closer look.</p>
+</section>
+
+<h2>Start here</h2>
+<div class="cards">
+{% assign guides = site.pages | where_exp: "p", "p.path contains 'guides/'" | where_exp: "p", "p.order" | sort: "order" %}
+{% for g in guides %}
+  <a class="card" href="{{ g.url | relative_url }}">
+    <h3>{{ g.title | split: ' - ' | first }}</h3>
+    <p>{{ g.description }}</p>
+  </a>
+{% endfor %}
+</div>
+
+<h2>Why trust these guides?</h2>
+<p>We don't pretend to have tested every bag and gadget in a lab. Each guide is built from airline and airport rules, manufacturer specifications and published independent tests, which we name and link to. Where rules differ between airlines, we say so and tell you to check before you fly. <a href="{{ '/how-we-research/' | relative_url }}">Read how we research</a>.</p>
+
+{% include shop-promo.html %}
