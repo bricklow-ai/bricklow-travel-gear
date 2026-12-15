@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bricklow-ai.github.io/bricklow-travel-gear/sitemap.xml
