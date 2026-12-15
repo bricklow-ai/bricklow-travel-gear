@@ -1,0 +1,16 @@
+---
+title: All guides
+layout: default
+description: Every Bricklow Travel Gear guide in one place.
+---
+<h1>All guides</h1>
+<p>Each guide explains what to look for first, then shortlists options using airline rules, manufacturer specs and independent test results. Read <a href="{{ '/how-we-research/' | relative_url }}">how we research</a>.</p>
+<div class="cards">
+{% assign guides = site.pages | where_exp: "p", "p.path contains 'guides/'" | where_exp: "p", "p.order" | sort: "order" %}
+{% for g in guides %}
+  <a class="card" href="{{ g.url | relative_url }}">
+    <h3>{{ g.title | split: ' - ' | first }}</h3>
+    <p>{{ g.description }}</p>
+  </a>
+{% endfor %}
+</div>
