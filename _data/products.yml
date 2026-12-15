@@ -1,0 +1,215 @@
+# ---------------------------------------------------------------
+#  Every product on the site lives in this one file.
+#
+#  search:  the words used to build the Amazon UK search link.
+#  link:    OPTIONAL. Paste a direct product link here (for example the
+#           SiteStripe link Amazon gives you) and the button uses it
+#           instead of the search link. Leave as "" otherwise.
+#
+#  Facts below come from manufacturer or retailer listings, airline
+#  rules and the independent tests named in each guide (checked
+#  December 2026). Re-check a listing before editing a fact here.
+# ---------------------------------------------------------------
+
+# ===== Underseat bags =====
+underseat-40x30x20:
+  name: A 40 x 30 x 20cm underseat bag
+  best_for: Flying Ryanair or Wizz Air without paying for a bag
+  facts:
+    - Matches Ryanair's and Wizz Air's free underseat allowance of 40 x 30 x 20cm (Which?, December 2026)
+    - Also fits inside easyJet's larger 45 x 36 x 20cm free bag
+    - Comes as backpacks, holdalls and wheel-less "underseat" cases from lots of brands
+  watch_out: Check the listed size includes handles, straps and pockets. A bag that's 40 x 30 x 20cm empty can bulge past the limit when packed full.
+  search: underseat cabin bag 40x30x20
+  link: ""
+
+underseat-40x20x25:
+  name: A 40 x 20 x 25cm underseat backpack (the old Ryanair size)
+  best_for: One bag that fits Ryanair, Wizz Air and easyJet
+  facts:
+    - Built to Ryanair's old 40 x 20 x 25cm limit, which fits inside its current 40 x 30 x 20cm sizer
+    - Also fits easyJet's and Wizz Air's free bag sizes when not overstuffed
+    - Widely sold, so there are plenty of cheap options and colours
+  watch_out: At around 20 litres it's small. It's also too deep for Jet2 and BA's 15cm-deep free bag.
+  search: underseat backpack 40x20x25
+  link: ""
+
+underseat-45x36x20:
+  name: A 45 x 36 x 20cm easyJet-size underseat bag
+  best_for: Getting the most free space on easyJet
+  facts:
+    - Matches easyJet's free underseat bag of 45 x 36 x 20cm, including handles and wheels (Which?, December 2026)
+    - easyJet allows up to 15kg in this bag
+    - Noticeably roomier than a Ryanair-size bag
+  watch_out: Too big for Ryanair, Wizz Air or Jet2's free bag. Only buy this size if you mostly fly easyJet.
+  search: easyjet underseat cabin bag 45x36x20
+  link: ""
+
+cabin-max-metz:
+  name: Cabin Max Metz underseat backpack
+  best_for: A well-known budget backpack made for airline sizers
+  facts:
+    - UK brand Cabin Max sells the Metz in sizes made for budget airline underseat limits, including 40 x 20 x 25cm
+    - Clamshell opening, so it packs like a small suitcase
+    - Padded laptop sleeve on most versions
+  watch_out: Several Metz sizes exist. Check the exact dimensions in the listing match your airline before you buy.
+  search: Cabin Max Metz 40x20x25
+  link: ""
+
+# ===== Plug adapters =====
+tec-uk-eu:
+  name: TEC UK to EU adapter twin pack
+  best_for: A cheap, simple adapter for Europe
+  facts:
+    - Lets a UK three-pin plug go into a European two-pin socket
+    - Sold as a pair, so you can charge two things at once
+    - Recommended by Tech Advisor as the simplest option for Europe
+  watch_out: Europe only. It doesn't change the voltage, which is fine for phone and laptop chargers but not for most UK hairdryers or straighteners.
+  search: TEC UK to EU travel adapter twin pack
+  link: ""
+
+go-travel-duo:
+  name: Go Travel Duo earthed UK to EU adapter
+  best_for: Charging several things from one European socket
+  facts:
+    - Two UK sockets plus two USB-A ports in one adapter
+    - Earthed, according to the maker; a US/Canada version is also sold
+    - Listed in Tech Advisor's best travel adapters
+  watch_out: The USB ports are USB-A, not USB-C, so fast-charging a newer phone needs your own plug in one of the sockets.
+  search: Go Travel Duo earthed UK to EU adapter
+  link: ""
+
+skross-muv-usb:
+  name: SKROSS World Travel Adapter MUV USB
+  best_for: One adapter for Europe, the USA, Australia and most of Asia
+  facts:
+    - Covers UK, US, Australian and European sockets, and most of Asia
+    - Accepts UK plugs and has two USB-A ports
+    - Swiss brand SKROSS is one of the best-known travel adapter makers
+  watch_out: It's two-pin and unearthed (Tech Advisor), so it isn't ideal for earthed laptop chargers on long stays.
+  search: SKROSS World Travel Adapter MUV USB
+  link: ""
+
+zendure-passport-iii:
+  name: Zendure Passport III
+  best_for: Fast-charging a laptop and phone anywhere in the world
+  facts:
+    - Works in over 200 countries and regions, according to Zendure
+    - Four USB-C ports and one USB-A, up to 65W in total (Tech Advisor)
+    - Can replace separate phone and laptop chargers on a long trip
+  watch_out: More expensive and bulkier than a simple adapter. Overkill for a week in Spain.
+  search: Zendure Passport III travel adapter
+  link: ""
+
+# ===== Power banks =====
+powerbank-10000:
+  name: A slim 10,000mAh power bank
+  best_for: A day of phone use on holiday, with the least weight
+  facts:
+    - About 37Wh, well under the 100Wh limit most airlines allow in the cabin without permission
+    - Usually enough for roughly two full phone charges, depending on the phone
+    - Look for USB-C in and out, so one cable charges both the bank and your phone
+  watch_out: Check the Wh rating is printed on the case. Airport security can refuse a power bank with no visible rating.
+  search: slim 10000mAh power bank USB-C
+  link: ""
+
+anker-nano-10k:
+  name: Anker Nano Power Bank (10K) with built-in USB-C cable
+  best_for: Not having to remember a separate cable
+  facts:
+    - 10,000mAh power bank from Anker with a built-in USB-C cable
+    - Well under the 100Wh cabin limit
+    - Anker is one of the most widely sold power bank brands in the UK
+  watch_out: The built-in cable is USB-C, so older iPhones with a Lightning port need an adapter or a separate cable.
+  search: Anker Nano power bank 10000 built-in USB-C cable
+  link: ""
+
+powerbank-20000:
+  name: A 20,000mAh power bank
+  best_for: Long-haul trips, or charging a tablet or laptop as well as a phone
+  facts:
+    - About 72 to 74Wh, still under the 100Wh limit for cabin bags
+    - Enough for several phone charges, or a partial laptop charge if it supports USB-C Power Delivery
+    - Look for a model with a 30W or higher USB-C output if you want to charge a laptop
+  watch_out: Roughly twice the weight of a 10,000mAh bank. Some airlines now limit how many power banks you can carry, so take one, not two.
+  search: 20000mAh power bank USB-C PD
+  link: ""
+
+# ===== Packing cubes =====
+eagle-creek-pack-it:
+  name: Eagle Creek Pack-It Essentials Cube Set
+  best_for: Durable cubes that last for years
+  facts:
+    - Named best overall in The Guardian's test of 26 packing cubes over 14 trips
+    - Set of cubes in different sizes from a long-running travel brand
+    - Lightweight fabric with mesh panels to see what's inside
+  watch_out: Costs several times more than budget sets that do a similar job.
+  search: Eagle Creek Pack-It Essentials cube set
+  link: ""
+
+amazon-basics-cubes:
+  name: Amazon Basics 4-piece packing cube set
+  best_for: Trying packing cubes for the first time on a budget
+  facts:
+    - Named best budget pick in The Guardian's packing cube test
+    - Four cubes in several sizes
+    - Usually the cheapest well-reviewed set on Amazon UK
+  watch_out: The Guardian's tester found the large cube is only about the size of other brands' medium.
+  search: Amazon Basics packing cubes 4 piece
+  link: ""
+
+thule-compression:
+  name: Thule Compression Cube Set
+  best_for: Squeezing more into a small cabin bag
+  facts:
+    - Named best compression cubes in The Guardian's packing cube test, with a smooth zip
+    - A second zip squashes the contents down once the cube is closed
+    - From Thule, a well-known luggage and roof box brand
+  watch_out: Compression saves space, not weight. On Ryanair or Wizz Air, a fuller bag still has to fit the sizer.
+  search: Thule compression packing cube set
+  link: ""
+
+bagail-compression:
+  name: Bagail 4-piece compression packing cubes
+  best_for: Compression cubes for less money
+  facts:
+    - Named best budget compression set in The Guardian's packing cube test
+    - Four cubes with an extra compression zip
+    - Popular, well-reviewed brand on Amazon
+  watch_out: Budget zips are the usual weak point. Don't force a zip around an overstuffed cube.
+  search: Bagail compression packing cubes
+  link: ""
+
+# ===== Hand luggage only extras =====
+liquids-bag:
+  name: A clear, resealable 1-litre toiletry bag
+  best_for: Getting through security at airports that still use the 100ml rule
+  facts:
+    - At airports with the 100ml rule, liquids must be in containers of 100ml or less, in a clear bag of about 1 litre (roughly 20 x 20cm)
+    - Reusable bags save buying plastic ones at the airport
+    - Still useful on the way home, as many holiday airports keep the 100ml rule
+  watch_out: Some airports insist on their own size of bag. If yours looks too big, security may ask you to swap.
+  search: clear toiletry bag airport 20x20 reusable
+  link: ""
+
+luggage-scale:
+  name: A digital luggage scale
+  best_for: Avoiding overweight fees on cabin and hold bags
+  facts:
+    - Hooks onto your bag handle and shows the weight on a small screen
+    - Small enough to pack, so you can weigh your bag again before flying home
+    - Cheap, often under £10
+  watch_out: Cheap scales can be a few hundred grams out. Leave yourself a little margin under the limit.
+  search: digital luggage scale
+  link: ""
+
+travel-bottles:
+  name: Refillable 100ml travel bottles
+  best_for: Taking your own shampoo and suncream in hand luggage
+  facts:
+    - Silicone or plastic bottles marked 100ml or less, which is what security checks
+    - Usually sold as a set with a clear bag
+    - Cheaper over time than buying travel-size products every trip
+  watch_out: Security goes by the size printed on the bottle, not how much is in it. A half-full 200ml bottle will still be taken.
+  search: travel bottles 100ml leakproof set
+  link: ""
