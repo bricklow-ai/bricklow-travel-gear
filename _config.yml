@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------
+#  Bricklow Travel Gear - site settings
+#  The only lines you normally need to change are marked  <-- EDIT
+# ---------------------------------------------------------------
+
+title: Bricklow Travel Gear
+tagline: Honest, research-based travel gear guides for UK travellers
+description: Plain-English buying guides for UK travellers. Underseat bags that fit Ryanair and easyJet, plug adapters, power banks you can fly with and packing cubes, researched from airline rules, manufacturer specs and independent tests.
+brand: Bricklow AI
+lang: en-GB
+
+# Your Amazon Associates UK tracking ID.
+# Every "Check price on Amazon UK" button on the site uses it.
+amazon_tag: "bricklowcarto-21"   # <-- EDIT if you make a separate ID for this site
+
+# An email address readers can contact you on (shown on About and Privacy pages).
+# Leave as "" to hide it.
+contact_email: ""         # <-- EDIT
+
+# Where the site lives. Leave these alone unless you move to your own domain.
+url: "https://bricklow-ai.github.io"
+baseurl: "/bricklow-travel-gear"
+
+timezone: Europe/London
+markdown: kramdown
+permalink: pretty
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+defaults:
+  - scope: { path: "guides" }
+    values: { layout: guide }
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude:
+  - README.md
+  - EDITING-GUIDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
