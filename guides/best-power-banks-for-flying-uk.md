@@ -3,6 +3,7 @@ title: Best power banks for flying from the UK (2026) - what airlines now allow
 category: Electrics
 description: The airline rules on power banks have tightened. What size you can take, where to pack it, and which type to buy.
 updated: 2026-12-15
+icon: powerbank
 order: 3
 ---
 
@@ -52,6 +53,8 @@ Power banks are usually sold by mAh, but airlines use Wh. To convert, multiply t
 **A known brand.** Cheap no-name power banks are more likely to overstate their capacity and skip safety protections.
 
 ## Options worth shortlisting
+
+{% include compare.html ids="powerbank-10000|anker-nano-10k|powerbank-20000" labels="Best for most trips|No cable to forget|Best for long-haul" %}
 
 {% include product.html id="powerbank-10000" label="Best for most trips" %}
 

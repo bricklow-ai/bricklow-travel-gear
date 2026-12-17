@@ -3,6 +3,7 @@ title: Best underseat bags for Ryanair, easyJet and Jet2 (2026) - which size do 
 category: Bags
 description: The free underseat bag size for each UK budget airline, and the bags that fit, so you don't pay at the gate.
 updated: 2026-12-15
+icon: bag
 order: 1
 ---
 
@@ -46,6 +47,8 @@ Source: [Which?, December 2026](https://www.which.co.uk/news/article/most-genero
 **Laptop sleeve.** Useful if you work while you travel. Make sure the bag still fits the sizer with the laptop in.
 
 ## Options worth shortlisting
+
+{% include compare.html ids="underseat-40x20x25|underseat-40x30x20|underseat-45x36x20|cabin-max-metz" labels="Fits Ryanair, Wizz Air and easyJet|Best for Ryanair and Wizz Air|Best for easyJet| " %}
 
 {% include product.html id="underseat-40x20x25" label="Fits Ryanair, Wizz Air and easyJet" %}
 

@@ -3,6 +3,7 @@ title: Best travel adapters for UK travellers (2026) - Europe, USA and worldwide
 category: Electrics
 description: Which plug adapter you need for Europe, the USA and further afield, and why a cheap one is often all you need.
 updated: 2026-12-15
+icon: plug
 order: 2
 ---
 
@@ -44,6 +45,8 @@ Italy and Switzerland also use their own socket shapes in some buildings. Most t
 **How many you need.** One adapter means one socket. Buying a pair, or one with several outlets, saves arguments over who charges first.
 
 ## Options worth shortlisting
+
+{% include compare.html ids="tec-uk-eu|go-travel-duo|skross-muv-usb|zendure-passport-iii" labels="Cheapest for Europe|Best for families in Europe|Best simple worldwide adapter|Best for laptops" %}
 
 {% include product.html id="tec-uk-eu" label="Cheapest for Europe" %}
 

@@ -3,6 +3,7 @@ title: Best packing cubes (2026) - are they worth it for hand luggage?
 category: Packing
 description: How packing cubes help you fit more into a small cabin bag, compression or standard, and the sets independent testers rate.
 updated: 2026-12-15
+icon: cubes
 order: 4
 ---
 
@@ -39,6 +40,8 @@ Packing cubes are zipped fabric pouches that keep your clothes in neat blocks. T
 **Weight.** Cubes add a little weight. It rarely matters, except on airlines with a strict 7 to 10kg limit.
 
 ## Options worth shortlisting
+
+{% include compare.html ids="amazon-basics-cubes|eagle-creek-pack-it|thule-compression|bagail-compression" labels="Best budget|Best overall in testing|Best compression|Cheaper compression" %}
 
 {% include product.html id="amazon-basics-cubes" label="Best budget" %}
 

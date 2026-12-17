@@ -1,16 +1,15 @@
 ---
 title: All guides
-layout: default
-description: Every Bricklow Travel Gear guide in one place.
+description: "Every Bricklow Travel Gear guide in one place."
+full: true
 ---
-<h1>All guides</h1>
-<p>Each guide explains what to look for first, then shortlists options using airline rules, manufacturer specs and independent test results. Read <a href="{{ '/how-we-research/' | relative_url }}">how we research</a>.</p>
-<div class="cards">
-{% assign guides = site.pages | where_exp: "p", "p.path contains 'guides/'" | where_exp: "p", "p.order" | sort: "order" %}
-{% for g in guides %}
-  <a class="card" href="{{ g.url | relative_url }}">
-    <h3>{{ g.title | split: ' - ' | first }}</h3>
-    <p>{{ g.description }}</p>
-  </a>
-{% endfor %}
+<header class="guide-hero">
+  <div class="wrap">
+    <p class="eyebrow">All guides</p>
+    <h1>Every buying guide, in one place</h1>
+    <p class="meta">Each guide explains what to look for first, then shortlists options using manufacturer specs and independent test results. <a href="{{ '/how-we-research/' | relative_url }}">How we research</a></p>
+  </div>
+</header>
+<div class="wrap" style="padding-top:28px">
+  {% include guide-cards.html %}
 </div>

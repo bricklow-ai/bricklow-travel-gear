@@ -3,6 +3,7 @@ title: Hand luggage only packing list for a European break (2026)
 category: Packing
 description: Everything you need to fly hand luggage only from the UK, including the liquids rules at UK airports and on the way home.
 updated: 2026-12-15
+icon: checklist
 order: 5
 ---
 
@@ -56,6 +57,8 @@ New security scanners have let some UK airports drop the 100ml limit. According 
 - Earphones
 
 ## Handy extras worth considering
+
+{% include compare.html ids="liquids-bag|travel-bottles|luggage-scale|tec-uk-eu" labels=" | | |For most of Europe" %}
 
 {% include product.html id="liquids-bag" %}
 
