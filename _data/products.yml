@@ -2,6 +2,14 @@
 #  Every product on the site lives in this one file.
 #
 #  search:  the words used to build the Amazon UK search link.
+#  icon/kind: the drawing and small label shown on the product card.
+#  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
+#  icon/kind: the drawing and small label shown on the product card.
+#  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
+#  icon/kind: the drawing and small label shown on the product card.
+#  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
+#  icon/kind: the drawing and small label shown on the product card.
+#  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
 #  link:    OPTIONAL. Paste a direct product link here (for example the
 #           SiteStripe link Amazon gives you) and the button uses it
 #           instead of the search link. Leave as "" otherwise.
@@ -13,6 +21,14 @@
 
 # ===== Underseat bags =====
 underseat-40x30x20:
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
   name: A 40 x 30 x 20cm underseat bag
   best_for: Flying Ryanair or Wizz Air without paying for a bag
   facts:
@@ -24,6 +40,14 @@ underseat-40x30x20:
   link: ""
 
 underseat-40x20x25:
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
   name: A 40 x 20 x 25cm underseat backpack (the old Ryanair size)
   best_for: One bag that fits Ryanair, Wizz Air and easyJet
   facts:
@@ -35,6 +59,14 @@ underseat-40x20x25:
   link: ""
 
 underseat-45x36x20:
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
   name: A 45 x 36 x 20cm easyJet-size underseat bag
   best_for: Getting the most free space on easyJet
   facts:
@@ -46,6 +78,14 @@ underseat-45x36x20:
   link: ""
 
 cabin-max-metz:
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
+  icon: bag
+  kind: Cabin bag
   name: Cabin Max Metz underseat backpack
   best_for: A well-known budget backpack made for airline sizers
   facts:
@@ -58,6 +98,14 @@ cabin-max-metz:
 
 # ===== Plug adapters =====
 tec-uk-eu:
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
   name: TEC UK to EU adapter twin pack
   best_for: A cheap, simple adapter for Europe
   facts:
@@ -69,6 +117,14 @@ tec-uk-eu:
   link: ""
 
 go-travel-duo:
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
   name: Go Travel Duo earthed UK to EU adapter
   best_for: Charging several things from one European socket
   facts:
@@ -80,6 +136,14 @@ go-travel-duo:
   link: ""
 
 skross-muv-usb:
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
   name: SKROSS World Travel Adapter MUV USB
   best_for: One adapter for Europe, the USA, Australia and most of Asia
   facts:
@@ -91,6 +155,14 @@ skross-muv-usb:
   link: ""
 
 zendure-passport-iii:
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
+  icon: plug
+  kind: Travel adapter
   name: Zendure Passport III
   best_for: Fast-charging a laptop and phone anywhere in the world
   facts:
@@ -103,6 +175,14 @@ zendure-passport-iii:
 
 # ===== Power banks =====
 powerbank-10000:
+  icon: powerbank
+  kind: Power bank
+  icon: powerbank
+  kind: Power bank
+  icon: powerbank
+  kind: Power bank
+  icon: powerbank
+  kind: Power bank
   name: A slim 10,000mAh power bank
   best_for: A day of phone use on holiday, with the least weight
   facts:
@@ -114,6 +194,14 @@ powerbank-10000:
   link: ""
 
 anker-nano-10k:
+  icon: powerbank
+  kind: Power bank
+  icon: powerbank
+  kind: Power bank
+  icon: powerbank
+  kind: Power bank
+  icon: powerbank
+  kind: Power bank
   name: Anker Nano Power Bank (10K) with built-in USB-C cable
   best_for: Not having to remember a separate cable
   facts:
@@ -125,6 +213,14 @@ anker-nano-10k:
   link: ""
 
 powerbank-20000:
+  icon: powerbank
+  kind: Power bank
+  icon: powerbank
+  kind: Power bank
+  icon: powerbank
+  kind: Power bank
+  icon: powerbank
+  kind: Power bank
   name: A 20,000mAh power bank
   best_for: Long-haul trips, or charging a tablet or laptop as well as a phone
   facts:
@@ -137,6 +233,14 @@ powerbank-20000:
 
 # ===== Packing cubes =====
 eagle-creek-pack-it:
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
   name: Eagle Creek Pack-It Essentials Cube Set
   best_for: Durable cubes that last for years
   facts:
@@ -148,6 +252,14 @@ eagle-creek-pack-it:
   link: ""
 
 amazon-basics-cubes:
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
   name: Amazon Basics 4-piece packing cube set
   best_for: Trying packing cubes for the first time on a budget
   facts:
@@ -159,6 +271,14 @@ amazon-basics-cubes:
   link: ""
 
 thule-compression:
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
   name: Thule Compression Cube Set
   best_for: Squeezing more into a small cabin bag
   facts:
@@ -170,6 +290,14 @@ thule-compression:
   link: ""
 
 bagail-compression:
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
+  icon: cubes
+  kind: Packing cubes
   name: Bagail 4-piece compression packing cubes
   best_for: Compression cubes for less money
   facts:
@@ -182,6 +310,14 @@ bagail-compression:
 
 # ===== Hand luggage only extras =====
 liquids-bag:
+  icon: liquids
+  kind: Liquids bag
+  icon: liquids
+  kind: Liquids bag
+  icon: liquids
+  kind: Liquids bag
+  icon: liquids
+  kind: Liquids bag
   name: A clear, resealable 1-litre toiletry bag
   best_for: Getting through security at airports that still use the 100ml rule
   facts:
@@ -193,6 +329,14 @@ liquids-bag:
   link: ""
 
 luggage-scale:
+  icon: scale
+  kind: Luggage scale
+  icon: scale
+  kind: Luggage scale
+  icon: scale
+  kind: Luggage scale
+  icon: scale
+  kind: Luggage scale
   name: A digital luggage scale
   best_for: Avoiding overweight fees on cabin and hold bags
   facts:
@@ -204,6 +348,14 @@ luggage-scale:
   link: ""
 
 travel-bottles:
+  icon: bottle
+  kind: Travel bottles
+  icon: bottle
+  kind: Travel bottles
+  icon: bottle
+  kind: Travel bottles
+  icon: bottle
+  kind: Travel bottles
   name: Refillable 100ml travel bottles
   best_for: Taking your own shampoo and suncream in hand luggage
   facts:
