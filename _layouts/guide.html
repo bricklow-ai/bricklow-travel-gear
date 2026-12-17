@@ -1,11 +1,23 @@
 ---
 layout: default
 ---
-<article class="guide">
-  <p class="crumbs"><a href="{{ '/guides/' | relative_url }}">Guides</a> › {{ page.category }}</p>
-  <h1>{{ page.title }}</h1>
-  <p class="meta">Updated {{ page.updated | date: "%-d %B %Y" }} · Researched, not hands-on tested. <a href="{{ '/how-we-research/' | relative_url }}">How we research</a></p>
-  {% include disclosure-box.html %}
-  {{ content }}
-  {% include shop-promo.html %}
-</article>
+<header class="guide-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="{{ '/guides/' | relative_url }}">Guides</a><span>/</span>{{ page.category }}</p>
+    <div class="guide-hero-row">
+      <span class="guide-ico" aria-hidden="true">{% include icon.html name=page.icon size=34 stroke=1.5 %}</span>
+      <div>
+        <h1>{{ page.title }}</h1>
+        <p class="meta">By the {{ site.title }} team · Updated {{ page.updated | date: "%-d %B %Y" }} · Researched, not hands-on tested. <a href="{{ '/how-we-research/' | relative_url }}">How we research</a></p>
+      </div>
+    </div>
+    {% include trust-strip.html %}
+  </div>
+</header>
+<div class="wrap">
+  <article class="guide prose">
+    {% include disclosure-box.html %}
+    {{ content }}
+    {% include shop-promo.html %}
+  </article>
+</div>
