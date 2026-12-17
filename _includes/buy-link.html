@@ -1,0 +1,12 @@
+{%- comment -%} Sets buy_url, buy_store, buy_rel for product p. {%- endcomment -%}
+{%- if p.retailer == "halfords" -%}
+  {%- assign buy_store = "Halfords" -%}
+  {%- assign buy_rel = "nofollow noopener" -%}
+  {%- if p.link and p.link != "" -%}{%- assign buy_url = p.link -%}{%- else -%}
+  {%- capture buy_url -%}https://www.halfords.com/search?q={{ p.search | url_encode }}{%- endcapture -%}{%- endif -%}
+{%- else -%}
+  {%- assign buy_store = "Amazon UK" -%}
+  {%- assign buy_rel = "sponsored nofollow noopener" -%}
+  {%- if p.link and p.link != "" -%}{%- assign buy_url = p.link -%}{%- else -%}
+  {%- capture buy_url -%}https://www.amazon.co.uk/s?k={{ p.search | url_encode }}{% if site.amazon_tag != "" %}&tag={{ site.amazon_tag }}{% endif %}{%- endcapture -%}{%- endif -%}
+{%- endif -%}

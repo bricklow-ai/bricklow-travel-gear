@@ -1,17 +1,22 @@
 {%- assign p = site.data.products[include.id] -%}
-{%- if p.link and p.link != "" -%}
-  {%- assign buy_url = p.link -%}
-{%- else -%}
-  {%- assign q = p.search | url_encode -%}
-  {%- capture buy_url -%}https://www.amazon.co.uk/s?k={{ q }}{% if site.amazon_tag != "" %}&tag={{ site.amazon_tag }}{% endif %}{%- endcapture -%}
-{%- endif -%}
-<div class="product">
-  {% if include.label %}<p class="product-label">{{ include.label }}</p>{% endif %}
-  <h3>{{ p.name }}</h3>
-  <p class="best-for"><strong>Best for:</strong> {{ p.best_for }}</p>
-  <ul>
-    {% for f in p.facts %}<li>{{ f }}</li>{% endfor %}
-  </ul>
-  <p class="watch-out"><strong>Watch out:</strong> {{ p.watch_out }}</p>
-  <a class="btn" href="{{ buy_url }}" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon UK</a>
-</div>
+{%- include buy-link.html -%}
+{%- assign label = include.label | default: p.badge -%}
+<article class="pcard" id="pick-{{ include.id }}">
+  <div class="pcard-media" aria-hidden="true">
+    <div class="pcard-art">{% include icon.html name=p.icon size=56 stroke=1.4 %}</div>
+    <span class="pcard-kind">{{ p.kind }}</span>
+  </div>
+  <div class="pcard-body">
+    {% if label %}<p class="badge">{% include icon.html name="star" size=13 %}{{ label }}</p>{% endif %}
+    <h3 class="pcard-title">{{ p.name }}</h3>
+    <p class="pcard-bestfor"><span class="eyebrow">Best for</span>{{ p.best_for }}</p>
+    <ul class="pcard-facts">
+      {% for f in p.facts %}<li>{% include icon.html name="check" size=18 stroke=2.2 %}<span>{{ f }}</span></li>{% endfor %}
+    </ul>
+    <div class="pcard-watch">{% include icon.html name="info" size=18 %}<p><strong>Worth knowing:</strong> {{ p.watch_out }}</p></div>
+    <div class="pcard-cta">
+      <a class="btn-buy{% if buy_store == 'Halfords' %} btn-alt{% endif %}" href="{{ buy_url }}" target="_blank" rel="{{ buy_rel }}">Check price at {{ buy_store }}{% include icon.html name="arrow" size=18 stroke=2.2 %}</a>
+      <p class="pcard-note">{% if buy_store == "Halfords" %}Sold by Halfords, not Amazon. We earn nothing from this link.{% else %}Live price and delivery shown on Amazon. Affiliate link.{% endif %}</p>
+    </div>
+  </div>
+</article>

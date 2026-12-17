@@ -1,0 +1,12 @@
+<div class="cards">
+{% assign guides = site.pages | where_exp: "p", "p.path contains 'guides/'" | where_exp: "p", "p.order" | sort: "order" %}
+{% for g in guides %}
+  <a class="card" href="{{ g.url | relative_url }}">
+    <span class="card-ico">{% include icon.html name=g.icon size=24 %}</span>
+    <span class="eyebrow">{{ g.category }}</span>
+    <h3>{{ g.title | split: ' - ' | first }}</h3>
+    <p>{{ g.description }}</p>
+    <span class="more">Read the guide {% include icon.html name="arrow" size=16 stroke=2.2 %}</span>
+  </a>
+{% endfor %}
+</div>

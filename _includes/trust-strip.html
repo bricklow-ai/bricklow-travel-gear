@@ -1,0 +1,6 @@
+<ul class="trust">
+  <li>{% include icon.html name="book" size=20 %}<span><strong>Researched</strong> from named tests and maker specs</span></li>
+  <li>{% include icon.html name="shield" size=20 %}<span><strong>Independent.</strong> No brand pays to be listed</span></li>
+  <li>{% include icon.html name="clock" size=20 %}<span><strong>Checked</strong> {% if page.updated %}{{ page.updated | date: "%B %Y" }}{% else %}regularly{% endif %}</span></li>
+  <li>{% include icon.html name="coin" size=20 %}<span><strong>Free to read.</strong> We may earn on purchases</span></li>
+</ul>
