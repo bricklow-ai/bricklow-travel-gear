@@ -8,6 +8,8 @@ tagline: Honest, research-based travel gear guides for UK travellers
 description: Plain-English buying guides for UK travellers. Underseat bags that fit Ryanair and easyJet, plug adapters, power banks you can fly with and packing cubes, researched from airline rules, manufacturer specs and independent tests.
 brand: Bricklow AI
 lang: en-GB
+theme_color: "#0f766e"
+theme_deep: "#134e4a"
 
 # Your Amazon Associates UK tracking ID.
 # Every "Check price on Amazon UK" button on the site uses it.
@@ -31,7 +33,7 @@ plugins:
 
 defaults:
   - scope: { path: "guides" }
-    values: { layout: guide }
+    values: { layout: guide, full: true }
   - scope: { path: "" }
     values: { layout: default }
 

@@ -1,24 +1,32 @@
 ---
-title: Honest travel gear guides for UK travellers
-description: Plain-English travel gear guides for UK travellers. Bags that fit budget airline rules, plug adapters, power banks you can fly with and packing cubes.
+title: "Honest travel gear guides for UK flyers"
+description: "Plain-English travel gear guides for UK travellers: underseat bags, plug adapters, power banks and packing cubes, researched from airline rules and independent tests."
+full: true
 ---
 <section class="hero">
-  <h1>Travel gear, explained without the hype.</h1>
-  <p>Plain-English buying guides for people flying from the UK. We check the airline rules first, then tell you what actually matters, what to avoid, and which options are worth a closer look.</p>
+  <div class="wrap">
+    <p class="eyebrow">{{ site.brand }} · Travel gear guides for UK flyers</p>
+    <h1>Pack smarter. Fly lighter.</h1>
+    <p class="lede">Plain-English travel gear guides for UK travellers. Airline bag sizes, plug adapters, power banks and packing, researched from current rules and independent tests.</p>
+    <div class="hero-actions">
+      <a class="btn-hero" href="#guides">Browse the guides {% include icon.html name="arrow" size=18 stroke=2.2 %}</a>
+      <a class="btn-ghost" href="{{ '/how-we-research/' | relative_url }}">How we research</a>
+    </div>
+    {% include trust-strip.html %}
+  </div>
 </section>
 
-<h2>Start here</h2>
-<div class="cards">
-{% assign guides = site.pages | where_exp: "p", "p.path contains 'guides/'" | where_exp: "p", "p.order" | sort: "order" %}
-{% for g in guides %}
-  <a class="card" href="{{ g.url | relative_url }}">
-    <h3>{{ g.title | split: ' - ' | first }}</h3>
-    <p>{{ g.description }}</p>
-  </a>
-{% endfor %}
+<div class="wrap">
+  <div class="section-title" id="guides">
+    <div><p class="eyebrow">Start here</p><h2>Our buying guides</h2></div>
+    <a href="{{ '/guides/' | relative_url }}">All guides →</a>
+  </div>
+  {% include guide-cards.html %}
+
+  <div class="section-title"><div><p class="eyebrow">Why trust us</p><h2>Honest by design</h2></div></div>
+  <div class="prose">
+    <p>We don't pretend to have tested every product in a lab. Each guide is built from manufacturer specifications, UK retailer listings and published independent tests, which we name and link to. Where we're not sure, we say so. We don't print prices or star ratings that go out of date, and no brand can pay to be listed. <a href="{{ '/how-we-research/' | relative_url }}">Read how we research</a>.</p>
+  </div>
+
+  {% include shop-promo.html %}
 </div>
-
-<h2>Why trust these guides?</h2>
-<p>We don't pretend to have tested every bag and gadget in a lab. Each guide is built from airline and airport rules, manufacturer specifications and published independent tests, which we name and link to. Where rules differ between airlines, we say so and tell you to check before you fly. <a href="{{ '/how-we-research/' | relative_url }}">Read how we research</a>.</p>
-
-{% include shop-promo.html %}
