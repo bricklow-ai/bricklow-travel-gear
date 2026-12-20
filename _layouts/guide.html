@@ -1,7 +1,8 @@
 ---
 layout: default
 ---
-<header class="guide-hero">
+<header class="guide-hero{% if page.hero %} has-photo{% endif %}">
+  {% if page.hero %}{% include photo.html id=page.hero alt=page.hero_alt w=1200 h=560 class="hero-photo" eager=true %}{% endif %}
   <div class="wrap">
     <p class="crumbs"><a href="{{ '/guides/' | relative_url }}">Guides</a><span>/</span>{{ page.category }}</p>
     <div class="guide-hero-row">
@@ -12,6 +13,7 @@ layout: default
       </div>
     </div>
     {% include trust-strip.html %}
+    {% if page.hero_by %}<p class="photo-credit">Photo: <a href="https://unsplash.com/photos/{{ page.hero_slug }}?utm_source=bricklow&amp;utm_medium=referral" rel="nofollow noopener" target="_blank">{{ page.hero_by }}</a> on Unsplash</p>{% endif %}
   </div>
 </header>
 <div class="wrap">
