@@ -4,6 +4,10 @@ category: Packing
 description: Everything you need to fly hand luggage only from the UK, including the liquids rules at UK airports and on the way home.
 updated: 2026-12-15
 icon: checklist
+hero: "1558828514-2b140e975af2"
+hero_alt: "Travellers relaxing in an airport lounge by the window"
+hero_by: "Lai Man Nung"
+hero_slug: "two-persons-lying-on-gang-chair-Td6Yy3S3Ls0"
 order: 5
 ---
 

@@ -4,6 +4,10 @@ category: Electrics
 description: Which plug adapter you need for Europe, the USA and further afield, and why a cheap one is often all you need.
 updated: 2026-12-15
 icon: plug
+hero: "1564517945244-d371c925640b"
+hero_alt: "A UK plug next to a European travel adapter"
+hero_by: "Call Me Fred"
+hero_slug: "two-white-power-adapters-on-white-background-nBfTARHPxiU"
 order: 2
 ---
 

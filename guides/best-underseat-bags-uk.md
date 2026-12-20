@@ -4,6 +4,10 @@ category: Bags
 description: The free underseat bag size for each UK budget airline, and the bags that fit, so you don't pay at the gate.
 updated: 2026-12-15
 icon: bag
+hero: "1537123144747-e43eff2e1040"
+hero_alt: "A traveller with a backpack and a small wheeled case in an airport"
+hero_by: "Gabriel Crismariu"
+hero_slug: "woman-holding-luggage-sUy1Ofpw1wA"
 order: 1
 ---
 

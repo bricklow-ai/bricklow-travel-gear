@@ -4,6 +4,10 @@ category: Packing
 description: How packing cubes help you fit more into a small cabin bag, compression or standard, and the sets independent testers rate.
 updated: 2026-12-15
 icon: cubes
+hero: "1648737967037-96967e9151b5"
+hero_alt: "Hands packing a neatly organised suitcase"
+hero_by: "Surface"
+hero_slug: "an-overhead-view-of-a-person-packing-a-suitcase-C-o9HNzQ_rA"
 order: 4
 ---
 

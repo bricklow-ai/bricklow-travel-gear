@@ -4,6 +4,10 @@ category: Electrics
 description: The airline rules on power banks have tightened. What size you can take, where to pack it, and which type to buy.
 updated: 2026-12-15
 icon: powerbank
+hero: "1614399113305-a127bb2ca893"
+hero_alt: "A power bank, earbuds and phone laid out ready for a trip"
+hero_by: "Atharva Whaval"
+hero_slug: "black-iphone-5-c-beside-white-usb-cable-fhv8SNVP7XE"
 order: 3
 ---
 
