@@ -200,3 +200,49 @@ tbody tr:last-child td{border-bottom:0}
 @media (max-width:440px){.trust{grid-template-columns:1fr}.header-inner{padding-top:8px;padding-bottom:6px}.logo small{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.site-header,.site-footer,.promo,.btn-buy,.btn-mini{display:none}.pcard,.compare{box-shadow:none;break-inside:avoid}}
+
+/* ---------- Photography (Unsplash, graded per site in theme.css) ---------- */
+.ph{position:relative;display:block;overflow:hidden;background:var(--hero-b);isolation:isolate}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.78) contrast(1.06) brightness(.96)}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,var(--grade-a) 0%,var(--grade-b) 100%);mix-blend-mode:soft-light;pointer-events:none}
+.ph::before{content:"";position:absolute;inset:0;z-index:1;background:var(--grade-tint);mix-blend-mode:color;opacity:.22;pointer-events:none}
+/* product card photo */
+.pcard-media{padding:0;background:var(--hero-b);border-right:0;justify-content:flex-end;align-items:flex-start;gap:0;min-height:100%}
+.pcard-media::before{display:none}
+.pcard-photo{position:absolute;inset:0}
+.pcard-photo img{height:100%}
+.pcard-tag{position:relative;z-index:2;margin:14px;display:inline-flex;align-items:center;gap:7px;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:rgba(12,10,9,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);padding:6px 10px;border-radius:999px}
+.pcard{grid-template-columns:230px 1fr}
+/* compare thumbs */
+.c-thumb{width:44px;height:44px;border-radius:12px;flex:none}
+/* guide cards */
+.card{padding:0 0 20px;overflow:hidden}
+.card > :not(.card-photo){margin-left:22px;margin-right:22px}
+.card-photo{aspect-ratio:16/9;margin:0 0 4px}
+.card-photo + .card-ico{margin-top:-38px;position:relative;z-index:2;background:var(--card);box-shadow:var(--shadow-sm)}
+.card:hover .card-photo img{transform:scale(1.04)}
+.card-photo img{transition:transform .5s ease}
+/* guide hero with photo */
+.guide-hero.has-photo{position:relative;overflow:hidden;background:var(--hero-b);color:#fff;border-bottom:0;padding:34px 0 30px}
+.guide-hero.has-photo .hero-photo{position:absolute;inset:0;z-index:0}
+.guide-hero.has-photo .hero-photo::before{opacity:.3}
+.guide-hero.has-photo .wrap{position:relative;z-index:2}
+.guide-hero.has-photo::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.55) 45%,var(--hero-fade) 100%)}
+.guide-hero.has-photo h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.guide-hero.has-photo .crumbs,.guide-hero.has-photo .crumbs a,.guide-hero.has-photo .meta,.guide-hero.has-photo .meta a{color:rgba(255,255,255,.82)}
+.guide-hero.has-photo .guide-ico{box-shadow:0 14px 30px -10px rgba(0,0,0,.6)}
+.guide-hero.has-photo .trust{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:none}
+.guide-hero.has-photo .trust li{color:rgba(255,255,255,.78)}
+.guide-hero.has-photo .trust strong{color:#fff}
+.guide-hero.has-photo .trust .ico{color:var(--hero-eyebrow)}
+.guide-hero.has-photo .guide-hero-row{padding-top:70px}
+.photo-credit{margin:14px 0 0;font-size:.72rem;color:rgba(255,255,255,.6)}
+.photo-credit a{color:rgba(255,255,255,.75)}
+.credits{font-size:.92rem}
+@media (max-width:760px){
+  .pcard{grid-template-columns:1fr}
+  .pcard-media{min-height:0;height:190px;padding:0}
+  .pcard-photo img{height:190px}
+  .guide-hero.has-photo .guide-hero-row{padding-top:36px}
+}
+@media print{.ph{display:none}}
