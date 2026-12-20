@@ -1,0 +1,15 @@
+---
+title: Photo credits
+description: Who took the photos used on this site.
+---
+<h1>Photo credits</h1>
+<p>The photos on this site come from <a href="https://unsplash.com/?utm_source=bricklow&amp;utm_medium=referral" rel="nofollow noopener">Unsplash</a> and are used under the <a href="https://unsplash.com/license" rel="nofollow noopener">Unsplash License</a>. They show the kind of product or situation each guide covers. They are not photos of the exact product for sale, so always check the retailer's listing before you buy.</p>
+<ul class="credits">
+{%- assign guides = site.pages | where_exp: "p", "p.hero_by" | sort: "order" -%}
+{%- for g in guides %}
+  <li><strong>{{ g.title | split: ' - ' | first }}</strong> (top of page): <a href="https://unsplash.com/photos/{{ g.hero_slug }}?utm_source=bricklow&amp;utm_medium=referral" rel="nofollow noopener">{{ g.hero_by }}</a></li>
+{%- endfor %}
+{%- for item in site.data.products %}{% assign p = item[1] %}{% if p.photo %}
+  <li><strong>{{ p.name }}</strong>: <a href="https://unsplash.com/photos/{{ p.photo_slug }}?utm_source=bricklow&amp;utm_medium=referral" rel="nofollow noopener">{{ p.photo_by }}</a></li>
+{%- endif %}{% endfor %}
+</ul>
