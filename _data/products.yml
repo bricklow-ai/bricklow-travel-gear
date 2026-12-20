@@ -3,6 +3,7 @@
 #
 #  search:  the words used to build the Amazon UK search link.
 #  icon/kind: the drawing and small label shown on the product card.
+#  photo/photo_alt/photo_by/photo_slug: the Unsplash photo on the card (see Photo credits page).
 #  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
 #  icon/kind: the drawing and small label shown on the product card.
 #  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
@@ -21,6 +22,10 @@
 
 # ===== Underseat bags =====
 underseat-40x30x20:
+  photo: "1601058837062-12e34fc7bfd4"
+  photo_alt: "A traveller with a backpack at an airport gate"
+  photo_by: "Atoms"
+  photo_slug: "woman-in-black-dress-wearing-black-sunglasses-holding-white-and-black-walking-stick-13nVZu8AZ3M"
   icon: bag
   kind: Cabin bag
   icon: bag
@@ -40,6 +45,10 @@ underseat-40x30x20:
   link: ""
 
 underseat-40x20x25:
+  photo: "1692750861233-cc370e4520fe"
+  photo_alt: "A traveller with a small backpack watching a plane take off"
+  photo_by: "INHYEOK PARK"
+  photo_slug: "a-man-with-a-backpack-looking-at-an-airplane-in-the-sky-D17HdUQk5P0"
   icon: bag
   kind: Cabin bag
   icon: bag
@@ -59,6 +68,10 @@ underseat-40x20x25:
   link: ""
 
 underseat-45x36x20:
+  photo: "1545595271-908483fa6e50"
+  photo_alt: "A traveller pulling a small case along an airport walkway"
+  photo_by: "Josh Sorenson"
+  photo_slug: "walking-man-holding-luggage-3ot5ppgOhew"
   icon: bag
   kind: Cabin bag
   icon: bag
@@ -78,6 +91,10 @@ underseat-45x36x20:
   link: ""
 
 cabin-max-metz:
+  photo: "1687992176093-6417a93fa3d0"
+  photo_alt: "Two travellers with backpacks walking through a bright airport terminal"
+  photo_by: "Cameron Cox"
+  photo_slug: "a-man-and-a-woman-walking-through-an-airport-KbeiZcW5byM"
   icon: bag
   kind: Cabin bag
   icon: bag
@@ -98,6 +115,10 @@ cabin-max-metz:
 
 # ===== Plug adapters =====
 tec-uk-eu:
+  photo: "1564517746937-14218d983034"
+  photo_alt: "A UK plug fitted into a European adapter"
+  photo_by: "Call Me Fred"
+  photo_slug: "white-adapter-on-white-surface-Pmt3feTfcTQ"
   icon: plug
   kind: Travel adapter
   icon: plug
@@ -117,6 +138,10 @@ tec-uk-eu:
   link: ""
 
 go-travel-duo:
+  photo: "1695244997861-efc70f409552"
+  photo_alt: "A white UK plug charger on a dark background"
+  photo_by: "Suleman Serwar"
+  photo_slug: "a-white-electrical-outlet-on-a-black-background-EnjsKt5eaAw"
   icon: plug
   kind: Travel adapter
   icon: plug
@@ -136,6 +161,10 @@ go-travel-duo:
   link: ""
 
 skross-muv-usb:
+  photo: "1762341124959-7d682c1b91dd"
+  photo_alt: "A travel charger plugged into a wall socket"
+  photo_by: "Zulfugar Karimov"
+  photo_slug: "a-charger-with-a-heart-symbol-plugged-in-8GXprY3nHPc"
   icon: plug
   kind: Travel adapter
   icon: plug
@@ -155,6 +184,10 @@ skross-muv-usb:
   link: ""
 
 zendure-passport-iii:
+  photo: "1586254117143-faa8f0a09bc6"
+  photo_alt: "A European plug charger on a blue background"
+  photo_by: "Markus Winkler"
+  photo_slug: "white-and-black-usb-cable-6GdTwbLqCfM"
   icon: plug
   kind: Travel adapter
   icon: plug
@@ -175,6 +208,10 @@ zendure-passport-iii:
 
 # ===== Power banks =====
 powerbank-10000:
+  photo: "1760708825913-65a50b3dc39b"
+  photo_alt: "A slim white power bank with three charging cables"
+  photo_by: "Andrey Matveev"
+  photo_slug: "white-power-bank-with-three-charging-cables-7JbgHNq4h4k"
   icon: powerbank
   kind: Power bank
   icon: powerbank
@@ -194,6 +231,10 @@ powerbank-10000:
   link: ""
 
 anker-nano-10k:
+  photo: "1635861321688-b63d28749a82"
+  photo_alt: "Someone charging their phone from a small power bank"
+  photo_by: "Reka Sarudi"
+  photo_slug: "a-person-holding-a-cell-phone-and-a-charger-GVRv0wMErKI"
   icon: powerbank
   kind: Power bank
   icon: powerbank
@@ -213,6 +254,10 @@ anker-nano-10k:
   link: ""
 
 powerbank-20000:
+  photo: "1736516434209-51ece1006788"
+  photo_alt: "Two power banks charging on a bed"
+  photo_by: "Konstantinos Papadopoulos"
+  photo_slug: "a-couple-of-electronic-devices-sitting-on-top-of-a-bed-8q8icoKEJIY"
   icon: powerbank
   kind: Power bank
   icon: powerbank
@@ -233,6 +278,10 @@ powerbank-20000:
 
 # ===== Packing cubes =====
 eagle-creek-pack-it:
+  photo: "1522199710521-72d69614c702"
+  photo_alt: "An open suitcase with a pouch, camera and sunglasses"
+  photo_by: "Anete Lūsiņa"
+  photo_slug: "black-dslr-camera-near-sunglasses-and-bag-GOZxrAlNIt4"
   icon: cubes
   kind: Packing cubes
   icon: cubes
@@ -252,6 +301,10 @@ eagle-creek-pack-it:
   link: ""
 
 amazon-basics-cubes:
+  photo: "1591719539805-81516f58dabc"
+  photo_alt: "A flat lay of travel pouches and small accessories"
+  photo_by: "Md Mahdi"
+  photo_slug: "green-and-yellow-plastic-container-QRjVtdc5_NU"
   icon: cubes
   kind: Packing cubes
   icon: cubes
@@ -271,6 +324,10 @@ amazon-basics-cubes:
   link: ""
 
 thule-compression:
+  photo: "1779364815233-84ec09c6d6d5"
+  photo_alt: "An open suitcase packed with clothes and travel essentials"
+  photo_by: "Jens Riesenberg"
+  photo_slug: "an-open-black-suitcase-packed-with-clothes-and-travel-essentials-UGydbuGHTK0"
   icon: cubes
   kind: Packing cubes
   icon: cubes
@@ -290,6 +347,10 @@ thule-compression:
   link: ""
 
 bagail-compression:
+  photo: "1779364815236-923ed8e77f5d"
+  photo_alt: "A suitcase being packed with clothes"
+  photo_by: "Jens Riesenberg"
+  photo_slug: "an-open-suitcase-overflowing-with-various-clothes-eZAvjULkrsY"
   icon: cubes
   kind: Packing cubes
   icon: cubes
@@ -310,6 +371,10 @@ bagail-compression:
 
 # ===== Hand luggage only extras =====
 liquids-bag:
+  photo: "1512206991021-e91d9403abfb"
+  photo_alt: "An open see-through toiletry bag with small cosmetics"
+  photo_by: "Annie Spratt"
+  photo_slug: "assorted-cosmetic-products-on-blue-bag-19O8XO4yfZU"
   icon: liquids
   kind: Liquids bag
   icon: liquids
@@ -329,6 +394,10 @@ liquids-bag:
   link: ""
 
 luggage-scale:
+  photo: "1581553680321-4fffae59fccd"
+  photo_alt: "Two cabin cases ready by the front door"
+  photo_by: "Kit (formerly ConvertKit)"
+  photo_slug: "man-in-black-denim-jeans-and-black-leather-shoes-standing-beside-black-luggage-bag-5SWgIJSsVJo"
   icon: scale
   kind: Luggage scale
   icon: scale
@@ -348,6 +417,10 @@ luggage-scale:
   link: ""
 
 travel-bottles:
+  photo: "1750271336429-8b0a507785c0"
+  photo_alt: "Small travel-size toiletry bottles on a woven tray"
+  photo_by: "sidath vimukthi"
+  photo_slug: "bath-products-are-neatly-arranged-in-a-woven-basket-6O4n8TYtk2s"
   icon: bottle
   kind: Travel bottles
   icon: bottle
