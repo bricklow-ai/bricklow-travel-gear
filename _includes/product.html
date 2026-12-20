@@ -2,9 +2,9 @@
 {%- include buy-link.html -%}
 {%- assign label = include.label | default: p.badge -%}
 <article class="pcard" id="pick-{{ include.id }}">
-  <div class="pcard-media" aria-hidden="true">
-    <div class="pcard-art">{% include icon.html name=p.icon size=56 stroke=1.4 %}</div>
-    <span class="pcard-kind">{{ p.kind }}</span>
+  <div class="pcard-media">
+    {% if p.photo %}{% include photo.html id=p.photo alt=p.photo_alt w=480 h=560 class="pcard-photo" %}{% endif %}
+    <span class="pcard-tag" aria-hidden="true">{% include icon.html name=p.icon size=16 stroke=2 %}{{ p.kind }}</span>
   </div>
   <div class="pcard-body">
     {% if label %}<p class="badge">{% include icon.html name="star" size=13 %}{{ label }}</p>{% endif %}

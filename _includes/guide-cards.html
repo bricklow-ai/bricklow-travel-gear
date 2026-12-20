@@ -2,6 +2,7 @@
 {% assign guides = site.pages | where_exp: "p", "p.path contains 'guides/'" | where_exp: "p", "p.order" | sort: "order" %}
 {% for g in guides %}
   <a class="card" href="{{ g.url | relative_url }}">
+    {% if g.hero %}{% include photo.html id=g.hero alt=g.hero_alt w=640 h=360 class="card-photo" %}{% endif %}
     <span class="card-ico">{% include icon.html name=g.icon size=24 %}</span>
     <span class="eyebrow">{{ g.category }}</span>
     <h3>{{ g.title | split: ' - ' | first }}</h3>

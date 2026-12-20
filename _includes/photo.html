@@ -1,0 +1,5 @@
+{%- comment -%} Graded Unsplash photo. include: id, alt, w, h, class, eager {%- endcomment -%}
+{%- assign w = include.w | default: 800 -%}{%- assign h = include.h | default: 600 -%}
+{%- assign w2 = w | times: 2 -%}{%- assign h2 = h | times: 2 -%}
+{%- capture base -%}https://images.unsplash.com/photo-{{ include.id }}?auto=format&fit=crop&q=60{%- endcapture -%}
+<span class="ph {{ include.class }}"><img src="{{ base }}&w={{ w }}&h={{ h }}" srcset="{{ base }}&w={{ w }}&h={{ h }} 1x, {{ base }}&w={{ w2 }}&h={{ h2 }} 2x" width="{{ w }}" height="{{ h }}" alt="{{ include.alt | escape }}" {% if include.eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async"></span>

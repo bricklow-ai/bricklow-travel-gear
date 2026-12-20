@@ -14,7 +14,7 @@
       {%- assign l = labels[forloop.index0] | strip -%}
       {%- if l == "" or l == nil -%}{%- assign l = p.badge | default: "Worth a look" -%}{%- endif -%}
       <tr>
-        <td class="c-name"><span class="c-name-in"><span class="c-ico">{% include icon.html name=p.icon size=22 %}</span><a href="#pick-{{ id }}">{{ p.name }}</a></span></td>
+        <td class="c-name"><span class="c-name-in">{% if p.photo %}{% include photo.html id=p.photo alt="" w=96 h=96 class="c-thumb" %}{% else %}<span class="c-ico">{% include icon.html name=p.icon size=22 %}</span>{% endif %}<a href="#pick-{{ id }}">{{ p.name }}</a></span></td>
         <td class="c-badge"><span class="chip">{{ l }}</span></td>
         <td class="c-best">{{ p.best_for }}</td>
         <td class="c-cta"><a class="btn-mini{% if buy_store == 'Halfords' %} btn-alt{% endif %}" href="{{ buy_url }}" target="_blank" rel="{{ buy_rel }}">{% if buy_store == "Halfords" %}Halfords{% else %}Check price{% endif %}{% include icon.html name="arrow" size=15 stroke=2.4 %}</a></td>
