@@ -11,6 +11,8 @@
 #  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
 #  icon/kind: the drawing and small label shown on the product card.
 #  retailer: OPTIONAL. "halfords" for items Amazon doesn't sell (button goes to Halfords).
+#  asin:    OPTIONAL. The 10-character Amazon product code. The button then opens
+#           that exact product page, with the Associates tag added for you.
 #  link:    OPTIONAL. Paste a direct product link here (for example the
 #           SiteStripe link Amazon gives you) and the button uses it
 #           instead of the search link. Leave as "" otherwise.
@@ -111,6 +113,7 @@ cabin-max-metz:
     - Padded laptop sleeve on most versions
   watch_out: Several Metz sizes exist. Check the exact dimensions in the listing match your airline before you buy.
   search: Cabin Max Metz 40x20x25
+  asin: "B07SM7GX84"
   link: ""
 
 # ===== Plug adapters =====
@@ -158,6 +161,7 @@ go-travel-duo:
     - Listed in Tech Advisor's best travel adapters
   watch_out: The USB ports are USB-A, not USB-C, so fast-charging a newer phone needs your own plug in one of the sockets.
   search: Go Travel Duo earthed UK to EU adapter
+  asin: "B07934HFX8"
   link: ""
 
 skross-muv-usb:
@@ -181,6 +185,7 @@ skross-muv-usb:
     - Swiss brand SKROSS is one of the best-known travel adapter makers
   watch_out: It's two-pin and unearthed (Tech Advisor), so it isn't ideal for earthed laptop chargers on long stays.
   search: SKROSS World Travel Adapter MUV USB
+  asin: "B08XZYPMY9"
   link: ""
 
 zendure-passport-iii:
@@ -251,6 +256,7 @@ anker-nano-10k:
     - Anker is one of the most widely sold power bank brands in the UK
   watch_out: The built-in cable is USB-C, so older iPhones with a Lightning port need an adapter or a separate cable.
   search: Anker Nano power bank 10000 built-in USB-C cable
+  asin: "B0C9CJKCH3"
   link: ""
 
 powerbank-20000:
@@ -344,6 +350,7 @@ thule-compression:
     - From Thule, a well-known luggage and roof box brand
   watch_out: Compression saves space, not weight. On Ryanair or Wizz Air, a fuller bag still has to fit the sizer.
   search: Thule compression packing cube set
+  asin: "B09NL9BWK2"
   link: ""
 
 bagail-compression:
@@ -367,6 +374,7 @@ bagail-compression:
     - Popular, well-reviewed brand on Amazon
   watch_out: Budget zips are the usual weak point. Don't force a zip around an overstuffed cube.
   search: Bagail compression packing cubes
+  asin: "B081N76WPK"
   link: ""
 
 # ===== Hand luggage only extras =====
