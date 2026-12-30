@@ -1,15 +1,18 @@
 ---
 title: All guides
 description: "Every Bricklow Travel Gear guide in one place."
+layout: default
 full: true
 ---
 <header class="guide-hero">
   <div class="wrap">
-    <p class="eyebrow">All guides</p>
     <h1>Every buying guide, in one place</h1>
     <p class="meta">Each guide explains what to look for first, then shortlists options using manufacturer specs and independent test results. <a href="{{ '/how-we-research/' | relative_url }}">How we research</a></p>
+    {% include trust-strip.html %}
   </div>
 </header>
-<div class="wrap" style="padding-top:28px">
-  {% include guide-cards.html %}
+<div class="wrap">
+  {% include disclosure-box.html %}
+  <div style="margin-top:22px">{% include guide-cards.html %}</div>
+  {% include shop-promo.html %}
 </div>
