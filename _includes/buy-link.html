@@ -7,6 +7,7 @@
 {%- else -%}
   {%- assign buy_store = "Amazon UK" -%}
   {%- assign buy_rel = "sponsored nofollow noopener" -%}
-  {%- if p.link and p.link != "" -%}{%- assign buy_url = p.link -%}{%- else -%}
+  {%- if p.link and p.link != "" -%}{%- assign buy_url = p.link -%}{%- elsif p.asin and p.asin != "" -%}
+  {%- capture buy_url -%}https://www.amazon.co.uk/dp/{{ p.asin }}{% if site.amazon_tag != "" %}?tag={{ site.amazon_tag }}{% endif %}{%- endcapture -%}{%- else -%}
   {%- capture buy_url -%}https://www.amazon.co.uk/s?k={{ p.search | url_encode }}{% if site.amazon_tag != "" %}&tag={{ site.amazon_tag }}{% endif %}{%- endcapture -%}{%- endif -%}
 {%- endif -%}
