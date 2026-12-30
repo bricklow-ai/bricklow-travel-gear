@@ -9,7 +9,7 @@ layout: default
       <span class="guide-ico" aria-hidden="true">{% include icon.html name=page.icon size=34 stroke=1.5 %}</span>
       <div>
         <h1>{{ page.title }}</h1>
-        <p class="meta">By the {{ site.title }} team · Updated {{ page.updated | date: "%-d %B %Y" }} · Researched, not hands-on tested. <a href="{{ '/how-we-research/' | relative_url }}">How we research</a></p>
+        <p class="meta">By the {{ site.title }} team{% if page.updated %} · Updated {{ page.updated | date: "%-d %B %Y" }}{% endif %} · Researched, not hands-on tested. <a href="{{ '/how-we-research/' | relative_url }}">How we research</a></p>
       </div>
     </div>
     {% include trust-strip.html %}
