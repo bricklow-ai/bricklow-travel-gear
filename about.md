@@ -1,6 +1,6 @@
 ---
 title: About
-description: About Bricklow Travel Gear, a Bricklow AI site.
+description: About Bricklow Travel Gear, a site from The Bricklow Studio.
 ---
 # About Bricklow Travel Gear
 

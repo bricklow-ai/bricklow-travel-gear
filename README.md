@@ -1,6 +1,6 @@
 # Bricklow Travel Gear
 
-Honest, research-based travel gear guides for UK travellers. A **Bricklow AI** site.
+Honest, research-based travel gear guides for UK travellers. A site from **The Bricklow Studio**.
 
 Live site: https://bricklow-ai.github.io/bricklow-travel-gear/
 
